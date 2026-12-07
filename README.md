@@ -12,7 +12,7 @@ A supplier ships parts between 5 plants, a central distribution centre in Venlo 
 
 | Scenario | What changes |
 |---|---|
-| **A. Baseline** | Daily shipments on all lanes; full truck only if 20+ pallets are waiting, otherwise groupage; road only |
+| **A. Baseline** | Daily shipments on all lanes; full truck only if 10+ pallets are waiting, otherwise groupage; road only |
 | **B. Frequency + mode choice** | Per lane, choose 5, 3, 2 or 1 shipments a week to minimise transport + holding cost (customer lanes keep at least 3 a week); build full loads; pick full truck vs groupage by cost; long lanes (900 km+) can use road-rail |
 | **C. B + milk runs** | Small drops from the same origin on the same day are combined into multi-stop routes, solved as a capacitated vehicle routing problem with Google OR-Tools |
 
