@@ -1,0 +1,13 @@
+site_id,name,city,country,lat,lon,type
+NLDC,Central Distribution Centre,Venlo,NL,51.37,6.17,DC
+CZP1,Plant Thermal,Liberec,CZ,50.77,15.06,Plant
+HUP1,Plant Electronics,Szekesfehervar,HU,47.19,18.41,Plant
+PLP1,Plant Compressors,Lodz,PL,51.76,19.46,Plant
+ITP1,Plant Powertrain,Turin,IT,45.07,7.69,Plant
+ESP1,Plant Climate,Barcelona,ES,41.39,2.17,Plant
+DEC1,OEM Customer,Wolfsburg,DE,52.42,10.79,Customer
+DEC2,OEM Customer,Ingolstadt,DE,48.77,11.42,Customer
+FRC1,OEM Customer,Valenciennes,FR,50.36,3.52,Customer
+BEC1,OEM Customer,Ghent,BE,51.05,3.72,Customer
+CZC1,OEM Customer,Mlada Boleslav,CZ,50.41,14.9,Customer
+SKC1,OEM Customer,Bratislava,SK,48.15,17.11,Customer

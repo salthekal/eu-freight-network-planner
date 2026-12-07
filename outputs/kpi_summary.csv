@@ -1,0 +1,4 @@
+scenario,shipments,trucks,pallets,transport_eur,holding_eur,total_eur,eur_per_pallet,truck_fill_rate,ltl_share_pallets,rail_share_pallets,co2_t,co2_kg_per_pallet,avg_transit_days
+A_Baseline,1090.0,136.0,5201.0,566243.0,12034.0,578277.0,108.87,0.397,0.658,0.0,177.4,34.11,1.69
+B_Frequency_Mode,672.0,188.0,5201.0,350838.0,24139.0,374977.0,67.46,0.584,0.303,0.272,100.2,19.27,2.23
+C_Plus_MilkRuns,647.0,186.0,5201.0,349204.0,24196.0,373401.0,67.14,0.598,0.294,0.272,101.9,19.58,2.24
