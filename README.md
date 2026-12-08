@@ -66,6 +66,20 @@ python charts.py   # charts -> outputs/charts/
 - Inventory holding: pallet value EUR 2,500 at 20% a year
 - CO2e: truck about 0.75 kg/km empty rising with load; rail 22 g/tkm; groupage 62 g/tkm x 1.35
 
+## How I built this with AI
+
+- **Framing.** I used Claude to turn a European transport planning job description into a planning question: how often to ship each lane, by which mode, and when milk runs pay off.
+- **Model design.** The AI and I set up the network (5 plants, a DC in Venlo, 6 customer plants, 20 lanes) and the three scenarios. I chose the business rules, for example that customer lanes keep at least 3 deliveries a week.
+- **Code.** The AI wrote the load building, frequency and mode choice, and the OR-Tools routing for milk runs. I checked the outputs for sense: pallets in equal pallets out per lane, no truck over 33 pallets, and transit times that match the mode.
+- **Testing the result.** When the first run showed a large saving, I checked where it came from. Most of it is frequency and mode, not routing, and the README says so. The trade-off (more stock in the pipeline, longer transit) is shown next to the saving.
+- **Write-up.** The AI drafted the charts and this README; every number comes from the scripts.
+
+## Limits
+
+- The volumes are generated for a fictional company, and the rates are planning-level, not real tariffs. The savings show how the method works, not what a specific network would save.
+- Distances are straight-line estimates scaled for road, not routed distances.
+- Daily demand is random around a fixed average per lane; real demand has trends, seasons and peaks that would change the best frequency per lane.
+
 ## Repository
 
 ```
