@@ -78,7 +78,7 @@ python charts.py   # charts -> outputs/charts/
 
 - The volumes are generated for a fictional company, and the rates are planning-level, not real tariffs. The savings show how the method works, not what a specific network would save.
 - Distances are straight-line estimates scaled for road, not routed distances.
-- Daily demand is random around a fixed average per lane; real demand has trends, seasons and peaks that would change the best frequency per lane.
+- Daily demand is random around an average per lane with a mild 12% wave over the 12 weeks; real demand has trends, seasons and peaks that would change the best frequency per lane.
 
 ## Repository
 
